@@ -1,7 +1,7 @@
 /*
  * Tailwind sem o preflight: o reset do Tailwind mudaria listas, títulos e botões.
- * A base visual é o CSS do site original (src/styles/styles.css, adaptado de taniarascia.com), na camada "components",
- * importado no layout.tsx junto com new-moon.css e extras.css. Utilitários do Tailwind
+ * A base visual (src/styles/styles.css, extras.css e pixel-world.css) fica na camada "components",
+ * importada no layout.tsx. Utilitários do Tailwind
  * continuam disponíveis e têm prioridade sobre ela.
  */
 @layer theme, base, components, utilities;

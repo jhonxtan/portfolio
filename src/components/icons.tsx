@@ -1,4 +1,4 @@
-// Ícones de traço (Lucide, licença ISC) — os mesmos usados no site original.
+// Ícones de traço (Lucide, licença ISC): menu, e-mail e redes sociais.
 import type { ReactNode } from 'react'
 
 function Stroke({ size = 24, children }: { size?: number; children: ReactNode }) {
@@ -21,26 +21,6 @@ function Stroke({ size = 24, children }: { size?: number; children: ReactNode })
 }
 
 type IconProps = { size?: number }
-
-export const Sun = ({ size }: IconProps) => (
-  <Stroke size={size}>
-    <circle cx="12" cy="12" r="4" />
-    <path d="M12 2v2" />
-    <path d="M12 20v2" />
-    <path d="m4.93 4.93 1.41 1.41" />
-    <path d="m17.66 17.66 1.41 1.41" />
-    <path d="M2 12h2" />
-    <path d="M20 12h2" />
-    <path d="m6.34 17.66-1.41 1.41" />
-    <path d="m19.07 4.93-1.41 1.41" />
-  </Stroke>
-)
-
-export const Moon = ({ size }: IconProps) => (
-  <Stroke size={size}>
-    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-  </Stroke>
-)
 
 export const Menu = ({ size }: IconProps) => (
   <Stroke size={size}>
@@ -78,23 +58,6 @@ export const Linkedin = ({ size = 20 }: IconProps) => (
   </Stroke>
 )
 
-export const Heart = ({ size = 20 }: IconProps) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="currentColor"
-    stroke="currentColor"
-    strokeWidth="1"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-  </svg>
-)
-
 export const StarIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" style={{ width: '1rem', height: '1rem', fill: 'currentColor' }}>
     <path
@@ -104,16 +67,3 @@ export const StarIcon = () => (
   </svg>
 )
 
-// Logos dos botões "Feito com" do rodapé
-export const NextLogo = () => (
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <circle cx="12" cy="12" r="12" fill="currentColor" />
-    <path d="M9 7.5v9M9 7.5l7.5 10M15.5 7.5v6" stroke="var(--color-background)" strokeWidth="1.8" fill="none" />
-  </svg>
-)
-
-export const VercelLogo = () => (
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M12 3 23 21H1z" fill="currentColor" />
-  </svg>
-)

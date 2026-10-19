@@ -33,7 +33,7 @@ function ProjectLinks({ project }: { project: Project }) {
   if (!project.writeup && !project.url && !code) return null
   return (
     <div className="card-links">
-      {project.writeup && <Link href={project.writeup}>Artigo</Link>}
+      {project.writeup && <Link href={project.writeup}>Estudo de caso</Link>}
       {project.url && (
         <a href={project.url} target="_blank" rel="noreferrer">
           Demo

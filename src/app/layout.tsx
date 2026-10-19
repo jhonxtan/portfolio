@@ -7,7 +7,6 @@ import { site } from '@/data/site'
 import './globals.css'
 // Importados aqui (e não via @import no globals.css) para o Next recarregar ao editar
 import '@/styles/styles.css'
-import '@/styles/new-moon.css'
 import '@/styles/extras.css'
 import '@/styles/pixel-world.css'
 
@@ -27,8 +26,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang="pt-BR"
-      // O site tem um tema só: a fase noturna (modo escuro)
-      className={`is-dark ${pixelify.variable} ${pressStart.variable} ${googleSansFlex.variable} ${googleSansCode.variable}`}
+      className={`${pixelify.variable} ${pressStart.variable} ${googleSansFlex.variable} ${googleSansCode.variable}`}
     >
       <body>
         <div id="layout" className="layout">

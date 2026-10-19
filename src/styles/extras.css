@@ -1,4 +1,4 @@
-/* Ajustes deste projeto que não existem no CSS original */
+/* Tokens de cor e ajustes gerais (o tema fica em pixel-world.css) */
 
 @layer components {
 /*
@@ -21,15 +21,6 @@
 /* Pixel art: mantém os pixels nítidos ao redimensionar */
 img[src$='.svg'] {
   image-rendering: pixelated;
-}
-
-/* Linhas de código geradas pelo rehype-prism-plus */
-pre[class*='language-'] .code-line {
-  display: inline;
-}
-
-pre[class*='language-'] .highlight-line {
-  display: block;
 }
 
 /* Ícone de âncora dos títulos dos posts */
@@ -95,11 +86,5 @@ a.anchor:focus-visible {
     margin-inline: -0.625rem;
     padding: 5px 0.625rem;
   }
-}
-
-/* Ícones SVG inline dentro dos botões do rodapé */
-.footer-menu-buttons .button svg {
-  width: 16px;
-  height: 16px;
 }
 }
