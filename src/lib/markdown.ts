@@ -5,7 +5,6 @@ import remarkRehype from 'remark-rehype'
 import rehypeRaw from 'rehype-raw'
 import rehypeSlug from 'rehype-slug'
 import rehypeAutolinkHeadings from 'rehype-autolink-headings'
-import rehypePrism from 'rehype-prism-plus'
 import rehypeStringify from 'rehype-stringify'
 import { toString } from 'hast-util-to-string'
 import { visit } from 'unist-util-visit'
@@ -13,7 +12,7 @@ import type { Element, Root } from 'hast'
 
 type Heading = { depth: number; id: string; text: string }
 
-// Ícone de link dos títulos (mesmo do gatsby-remark-autolink-headers)
+// Ícone de link que aparece ao passar o mouse nos títulos
 const linkIcon: Element = {
   type: 'element',
   tagName: 'svg',
@@ -45,7 +44,7 @@ function collectHeadings(headings: Heading[]) {
 
 const escape = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
-// Gera o HTML do sumário no mesmo formato do Gatsby: <ul><li><a/><ul>...</ul></li></ul>
+// Gera o HTML do sumário: <ul><li><a/><ul>...</ul></li></ul>
 function tocHtml(headings: Heading[]) {
   if (!headings.length) return ''
   let html = '<ul>'
@@ -81,7 +80,6 @@ export async function renderMarkdown(markdown: string) {
       properties: { className: ['anchor', 'before'], ariaHidden: 'true', tabIndex: -1 },
       content: linkIcon,
     })
-    .use(rehypePrism, { ignoreMissing: true })
     .use(rehypeStringify)
     .process(markdown)
 
