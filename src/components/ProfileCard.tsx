@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import Image from 'next/image'
 import { site } from '@/data/site'
 import { getAchievements } from '@/lib/content'
 
@@ -13,7 +14,7 @@ export async function ProfileCard() {
       <div className="profile-card-title">Player 1</div>
       <div className="profile-photo">
         {hasPhoto ? (
-          <img src={site.photo} alt={`Foto de ${site.fullName}`} width="400" height="400" />
+          <Image src={site.photo} alt={`Foto de ${site.fullName}`} width={400} height={400} sizes="(min-width: 1360px) 224px, 112px" priority />
         ) : (
           <img src="/images/player.svg" alt="" className="profile-photo-placeholder" />
         )}

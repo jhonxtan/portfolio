@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Google_Sans_Code, Google_Sans_Flex, Pixelify_Sans, Press_Start_2P } from 'next/font/google'
 import { Footer } from '@/components/Footer'
 import { Navigation } from '@/components/Navigation'
+import { ParallaxBackground } from '@/components/ParallaxBackground'
 import { Sidebar } from '@/components/Sidebar'
 import { site } from '@/data/site'
 import './globals.css'
@@ -29,11 +30,17 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       className={`${pixelify.variable} ${pressStart.variable} ${googleSansFlex.variable} ${googleSansCode.variable}`}
     >
       <body>
+        <a href="#main-content" className="skip-link">
+          Pular para o conteúdo
+        </a>
+        <ParallaxBackground />
         <div id="layout" className="layout">
           <Navigation />
           <Sidebar />
           <div className="main-wrapper">
-            <div className="main-container">{children}</div>
+            <div id="main-content" className="main-container">
+              {children}
+            </div>
             <Footer />
           </div>
         </div>

@@ -12,6 +12,7 @@ Gosto de desenvolver soluções alinhadas às necessidades de quem vai usá-las,
 ## O que eu faço
 
 - Desenvolvimento web com React.js, Next.js, Node.js e TypeScript
+- Aplicativos nativos para Windows com C# e WPF (como o [Framex](https://github.com/jhonxtan/FRAMEX))
 - Aplicativos e sistemas internos com AppSheet, FlutterFlow, Firebase e Supabase
 - Criação de sites com WordPress
 - Infraestrutura e suporte: redes LAN/WAN, firewalls, VMware e manutenção de hardware

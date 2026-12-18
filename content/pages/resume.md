@@ -55,6 +55,6 @@ Senador Canedo, Goiás · [jhonatan.v.j.97@gmail.com](mailto:jhonatan.v.j.97@gma
 
 ## Competências
 
-**Desenvolvimento:** JavaScript, React.js, Next.js, Node.js, desenvolvimento front-end, Firebase, Supabase, WordPress, AppSheet, FlutterFlow, inteligência artificial.
+**Desenvolvimento:** JavaScript, TypeScript, React.js, Next.js, Node.js, C#, WPF, PHP, desenvolvimento front-end, Firebase, Supabase, WordPress, AppSheet, FlutterFlow e inteligência artificial.
 
 **Infraestrutura e suporte:** redes LAN/WAN, engenharia de rede, firewalls, VMware, Shell script, solução de problemas de hardware, manutenção e reparo, Microsoft Office.

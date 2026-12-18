@@ -7,7 +7,7 @@ import { slugify } from '@/lib/helpers'
 import { getEntries } from '@/lib/content'
 
 const title = 'Habilidades'
-const description = 'Tecnologias, certificados e formação.'
+const description = 'Stack de desenvolvimento, certificações profissionais e formação acadêmica.'
 
 export const metadata: Metadata = { title, description }
 

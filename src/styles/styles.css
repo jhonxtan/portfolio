@@ -911,7 +911,14 @@ a.navbar-icon {
 }
 
 .main-wrapper {
-  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - var(--navbar-height));
+}
+
+.main-container {
+  flex: 1 0 auto;
+  width: 100%;
 }
 
 .main-content {
@@ -927,6 +934,10 @@ a.navbar-icon {
 }
 
 @media screen and (min-width: 1020px) {
+  .main-wrapper {
+    min-height: 100dvh;
+  }
+
   .main-container {
     padding-left: var(--layout-padding-horizontal);
   }

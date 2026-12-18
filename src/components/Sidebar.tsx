@@ -36,7 +36,12 @@ export function Sidebar() {
       <section className="sidebar-section">
         <nav className="sidebar-nav-links">
           {mainNavLinks.map((link) => (
-            <Link key={link.url} href={link.url} className={pathname === link.url ? 'active' : undefined}>
+            <Link
+              key={link.url}
+              href={link.url}
+              className={pathname === link.url ? 'active' : undefined}
+              aria-current={pathname === link.url ? 'page' : undefined}
+            >
               <img src={link.image} alt="" />
               {link.label}
             </Link>

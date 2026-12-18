@@ -19,7 +19,7 @@ export default async function Index() {
           <div>
             <h1 className="flex-align-center gap">Olá, eu sou o {site.name}!</h1>
             <p className="hero-description hero-tagline">
-              Desenvolvedor Web JavaScript: React, Next.js, Node.js e TypeScript.
+              Desenvolvedor Web com foco em JavaScript, React, Next.js, Node.js e TypeScript.
             </p>
             <Heading title="Uma breve linha do tempo" small />
             <ul className="hero-eras">
@@ -48,13 +48,21 @@ export default async function Index() {
                 <span className="era-dates">2023&ndash;hoje</span>
                 <span>
                   <Link href="/resume">Desenvolvedor</Link> Web na Prefeitura de Senador Canedo, criando
-                  soluções como o <Link href="/dashglpi">Plugin GLPI (DashGLPI)</Link>.
+                  soluções como o <Link href="/dashglpi">DashGLPI</Link>.
                 </span>
               </li>
             </ul>
             <p className="hero-description">
               <Link href="/me">Também</Link>: interessado em automações com inteligência artificial aplicada à gestão pública e em UX Design.
             </p>
+            <div className="hero-actions">
+              <Link href="/projects" className="button">
+                Ver projetos
+              </Link>
+              <Link href="/resume" className="button secondary">
+                Currículo
+              </Link>
+            </div>
           </div>
         </div>
       </Hero>
@@ -97,7 +105,7 @@ export default async function Index() {
           title="Projetos"
           slug="/projects"
           buttonText="Todos os projetos"
-          description="Soluções que desenvolvi para resolver problemas reais."
+          description="Dashboards de TI, apps nativos para Windows e projetos web feitos para resolver problemas reais."
           icon="/images/star.svg"
         />
         <ProjectHighlights projects={projectsList.filter((p) => p.highlight)} />
